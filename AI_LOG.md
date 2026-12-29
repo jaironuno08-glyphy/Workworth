@@ -51,6 +51,7 @@ Do **not** treat `src/App.jsx` as good. It is corrupted:
 - Weekly bar of daily gross. Recent banked shifts list.
 - Reset-everything asks on screen before wiping `localStorage` key `workworth.v1`.
 - Bank is disabled until the shift is at least 1 second.
+- Globe tab: rotating 3D globe, glowing city markers, drag to spin. Coffee, lunch, and phone show hours at the user's hourly rate. Prices are rough shelf prices, not a live feed.
 - Not rebuilt: gigs marketplace, referral links, Firebase sync.
 
 ## For ChatGPT
@@ -63,3 +64,4 @@ Do **not** treat `src/App.jsx` as good. It is corrupted:
 ## Notes
 
 - 2026-12-29 Grok: Read the GitHub repo. No ChatGPT log existed. Rebuilt the live tracker in the Grok preview from `App.jsx_fix app jsx`. Added this file so the next session can see what was done.
+- 2026-12-29 Grok: Added a Globe tab. Rotating three.js globe, glowing city markers, drag to spin, tap or list to select. Coffee / lunch / phone show hours at the user's hourly rate using rough shelf prices, not a live feed. Nav is now Home, Live, Globe, Coins, Week, You.
